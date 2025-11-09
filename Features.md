@@ -29,4 +29,3 @@ The server can detect and report a variety of user errors in the input expressio
 
 ### Custom Communication Protocol
 A clear and simple protocol is defined using `RequestProtocol` and `ResponseProtocol` objects, ensuring that the client and server communicate in a structured way. See the [[Communication Protocol]] page for details.
-```
