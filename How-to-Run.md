@@ -52,4 +52,3 @@ The `CalcClient` will try to read the server's host and port from a file named `
 *   The second line should be the port (e.g., `9999`).
 
 If this file is not found or cannot be read, the client will default to connecting to `localhost:9999`.
-```
